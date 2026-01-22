@@ -4,7 +4,7 @@ This repository hosts my engineering project portfolio, rendered as static HTML 
 
 ## Live Portfolio
 
-**https://rbollim1.github.io/Engineering_Portfolio/**
+**https://rbollim1.github.io/Career-Portfolio/**
 
 ## Projects
 
